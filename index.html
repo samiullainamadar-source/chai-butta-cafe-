@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chai Butta Cafe — Menu (Bijapur)</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Simple icon link (optional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-sQ8m6YQq8e3w6+JMlq5gqH5z8q5YwGq1p6lqH9q3w5gq7j+8xR6lq5g3Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="logo">
+        <div class="logo-mark">☕</div>
+        <div>
+          <h1>Chai Butta Cafe</h1>
+          <p class="tagline">Bijapur — Warm tea, tasty bites</p>
+        </div>
+      </div>
+
+      <div class="cta">
+        <input id="search" type="search" placeholder="Search menu items..." aria-label="Search menu items">
+        <select id="categoryFilter" aria-label="Filter category">
+          <option value="all">All Categories</option>
+          <option>Burger</option>
+          <option>Pizza</option>
+          <option>Pasta</option>
+          <option>Healthy Fest</option>
+          <option>Extras</option>
+          <option>Bites</option>
+          <option>Sandwiches</option>
+          <option>Maggie</option>
+        </select>
+        <button id="printBtn" title="Print menu"><i class="fas fa-print"></i> Print</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="menu-grid">
+
+      <!-- Left Column Categories -->
+      <div class="menu-column">
+        <article class="menu-section" data-category="Burger">
+          <h2 class="section-title">Burgers</h2>
+          <ul class="menu-list">
+            <li><span class="name">Veg Burger</span><span class="price">₹50</span></li>
+            <li><span class="name">Veg Cheese Burger</span><span class="price">₹60</span></li>
+            <li><span class="name">Veg Paneer Burger</span><span class="price">₹70</span></li>
+            <li><span class="name">Veg Cheese Paneer Burger</span><span class="price">₹75</span></li>
+            <li><span class="name">Veg Salsa Burger</span><span class="price">₹75</span></li>
+            <li><span class="name">Veg Mexican Burger</span><span class="price">₹80</span></li>
+            <li><span class="name">CSB Special Burger</span><span class="price">₹85</span></li>
+          </ul>
+        </article>
+
+        <article class="menu-section" data-category="Pizza">
+          <h2 class="section-title">Pizza</h2>
+          <ul class="menu-list">
+            <li><span class="name">Margherita Pizza</span><span class="price">₹80</span></li>
+            <li><span class="name">Veggie Delight Pizza</span><span class="price">₹90</span></li>
+            <li><span class="name">Onion Pizza</span><span class="price">₹90</span></li>
+            <li><span class="name">Sweet Corn Pizza</span><span class="price">₹95</span></li>
+            <li><span class="name">Paneer Wrapped Pizza</span><span class="price">₹95</span></li>
+            <li><span class="name">Extra Cheese Loaded Pizza</span><span class="price">₹110</span></li>
+            <li><span class="name">CSB Special Pizza</span><span class="price">₹115</span></li>
+          </ul>
+        </article>
+
+        <article class="menu-section" data-category="Pasta">
+          <h2 class="section-title">Pasta</h2>
+          <ul class="menu-list">
+            <li><span class="name">Red Sauce Pasta</span><span class="price">₹90</span></li>
+            <li><span class="name">White Sauce Pasta</span><span class="price">₹110</span></li>
+          </ul>
+        </article>
+
+        <article class="menu-section" data-category="Healthy Fest">
+          <h2 class="section-title">Healthy Fest</h2>
+          <ul class="menu-list">
+            <li><span class="name">Sprout Bhel</span><span class="price">₹40</span></li>
+            <li><span class="name">Corn Chat</span><span class="price">₹50</span></li>
+          </ul>
+        </article>
+
+        <article class="menu-section" data-category="Extras">
+          <h2 class="section-title">Extra Add-on Items</h2>
+          <ul class="menu-list">
+            <li><span class="name">Tea Extra Kulhad</span><span class="price">₹5</span></li>
+            <li><span class="name">Sugar Free</span><span class="price">₹5</span></li>
+            <li><span class="name">Extra Oreo</span><span class="price">₹5</span></li>
+            <li><span class="name">Extra Kit Kat</span><span class="price">₹10</span></li>
+            <li><span class="name">Extra Ice Cream</span><span class="price">₹10</span></li>
+            <li><span class="name">Extra Cold Coffee Kulhad</span><span class="price">₹10</span></li>
+            <li><span class="name">Extra Cheese</span><span class="price">₹15</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Right Column Categories -->
+      <div class="menu-column">
+        <article class="menu-section" data-category="Bites">
+          <h2 class="section-title">Bites</h2>
+          <ul class="menu-list">
+            <li><span class="name">Maska Bun</span><span class="price">₹25</span></li>
+            <li><span class="name">Garlic Bun</span><span class="price">₹35</span></li>
+            <li><span class="name">Plain Garlic Bread</span><span class="price">₹35</span></li>
+            <li><span class="name">Cheese Garlic Bread</span><span class="price">₹50</span></li>
+            <li><span class="name">French Fries</span><span class="price">₹70</span></li>
+            <li><span class="name">Masala Fries</span><span class="price">₹80</span></li>
+            <li><span class="name">Garlic Shots</span><span class="price">₹90</span></li>
+            <li><span class="name">Cheese Shots</span><span class="price">₹90</span></li>
+            <li><span class="name">Loaded Fries</span><span class="price">₹99</span></li>
+          </ul>
+        </article>
+
+        <article class="menu-section" data-category="Sandwiches">
+          <h2 class="section-title">Sandwiches</h2>
+          <ul class="menu-list">
+            <li><span class="name">Corn Masala Sandwich</span><span class="price">₹50</span></li>
+            <li><span class="name">Sev Onion Sandwich</span><span class="price">₹50</span></li>
+            <li><span class="name">Chilli Chatpata Sandwich</span><span class="price">₹55</span></li>
+            <li><span class="name">Bombay Kaccha Sandwich</span><span class="price">₹55</span></li>
+            <li><span class="name">Jam Sandwich</span><span class="price">₹35</span></li>
+            <li><span class="name">Veggie Grill</span><span class="price">₹65</span></li>
+            <li><span class="name">Cheese Chutney Sandwich</span><span class="price">₹65</span></li>
+            <li><span class="name">Chocolate Sandwich</span><span class="price">₹55</span></li>
+            <li><span class="name">Corn Mayo Sandwich</span><span class="price">₹65</span></li>
+            <li><span class="name">Paneer Takatak Sandwich</span><span class="price">₹75</span></li>
+            <li><span class="name">Tandoori Sandwich</span><span class="price">₹75</span></li>
+            <li><span class="name">Paneer Special Sandwich</span><span class="price">₹80</span></li>
+          </ul>
+        </article>
+
+        <article class="menu-section" data-category="Maggie">
+          <h2 class="section-title">Maggie</h2>
+          <ul class="menu-list">
+            <li><span class="name">Plain Maggie</span><span class="price">₹50</span></li>
+            <li><span class="name">Double Masala</span><span class="price">₹65</span></li>
+            <li><span class="name">Shezwan</span><span class="price">₹65</span></li>
+            <li><span class="name">Corn Cheese Maggie</span><span class="price">₹75</span></li>
+            <li><span class="name">Vegetable Maggie</span><span class="price">₹65</span></li>
+            <li><span class="name">Cheese & Butter Maggie</span><span class="price">₹75</span></li>
+            <li><span class="name">Tandoori Maggie</span><span class="price">₹75</span></li>
+            <li><span class="name">CSB Special Maggie</span><span class="price">₹80</span></li>
+            <li><span class="name">Paneer Maggie</span><span class="price">₹80</span></li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="about-inner">
+        <div class="about-text">
+          <h3>About Chai Butta Cafe</h3>
+          <p>Warm, welcoming, and perfect for chai lovers in Bijapur. Fresh tea, comforting maggie, crispy bites and more — made with love. Visit us for a cozy break or takeaway.</p>
+          <p class="muted">Address: (Add your address here) • Opening: 7:30 AM – 11:00 PM</p>
+        </div>
+        <div class="menu-image">
+          <!-- Replace with your uploaded cafe/menu photo -->
+          <img src="menu.jpg" alt="Chai Butta menu / cafe photo (replace menu.jpg with your image)" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Chai Butta Cafe — Bijapur • Designed for a warm tea experience</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
